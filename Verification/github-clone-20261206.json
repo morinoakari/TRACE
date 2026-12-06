@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-06",
+  "source": "https://github.com/morinoakari/TRACE.git",
+  "visibilityVerified": "PRIVATE",
+  "testedCommit": "d9af784abdbb86fde2efb8e7df876d517e7e19ef",
+  "clone": "Fresh directory from GitHub HTTPS; no original project or Library copied",
+  "sdkRestore": "Official releases, SHA-256 checked by Tools/Restore-Dependencies.ps1",
+  "editor": {
+    "status": "PASS",
+    "unity": "2022.3.22f1",
+    "sdk": "3.10.3",
+    "guides": 8,
+    "missingScripts": 0,
+    "udonCompile": "PASS",
+    "fontGlyphs": "PASS",
+    "guideCreator": "PASS",
+    "realVRChat": "NOT_TESTED"
+  },
+  "assetAudit": {
+    "status": "PASS",
+    "scope": "File inventory, preserved asset hashes, names, metadata, credential signatures; not a guarantee against every possible secret",
+    "checkedFiles": 274,
+    "bytes": 74981986,
+    "approvedFiles": 118,
+    "guides": [
+      "00",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "18"
+    ],
+    "maxFileBytes": 16467736,
+    "errors": []
+  },
+  "dependencyVersionChanges": 0,
+  "missingGUIDReferences": {},
+  "knownGUIDs": 6410,
+  "postTestGitStatus": "clean (dynamic TMP glyph cache restored after inspection)",
+  "previousClientSimAssertions": 159,
+  "clientSimRerunInGitHubClone": false,
+  "vrchatMultiplayer": "NOT_TESTED",
+  "headsetAndPhysicalPen": "NOT_TESTED",
+  "Quest": "NOT_TESTED"
+}

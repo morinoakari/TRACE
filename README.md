@@ -4,6 +4,8 @@ VRChatの立体ペンで、空間の線ガイドをなぞって作品を描く�
 
 Produced by Daisy Singula / Ludo Playworks。企画・レビュー：Ludo、実装・検証：Ludo Unity Studio。
 
+開発リポジトリ：[morinoakari/TRACE](https://github.com/morinoakari/TRACE) — **Private**。承認済み8種の保存基準であり、実VRChat検証済みの正式配布版ではありません。
+
 ## 現在の範囲
 
 2026-12-06の共有用プレビューを基準とした8種類の開発用プロジェクトです。開発本体の承認済み10種類のうち、許諾未解決のロボット・騎士は元データ・派生物とも含みません。残り20種類の旧試作、他作品、元モデル、開発用全体バックアップも対象外です。30種類完成版や、元開発環境全体の複製ではありません。
@@ -22,7 +24,7 @@ Unity側の間接依存は `Packages/packages-lock.json`、VPM依存は `Package
 
 ## Clone後の復元
 
-1. Privateリポジトリへのアクセス権があるGitHubアカウントで認証し、短いパスへCloneします。例：`C:/Projects/TRACE`。
+1. Privateリポジトリへのアクセス権があるGitHubアカウントで認証し、`git clone https://github.com/morinoakari/TRACE.git C:/Projects/TRACE` など短いパスへCloneします。Gitの認証とブラウザーのログインは別です。公式GitHub CLIの `gh auth login`、またはGit Credential Managerの正規認証を使います。認証ファイル・トークンをプロジェクトにコピーしないでください。
 2. Unityを開く前に、Windows PowerShellで `./Tools/Restore-Dependencies.ps1` を実行します。公式配布元からSDK 3.10.3を取得し、SHA-256を照合します。異なる既存バージョンは上書きせず停止します。
 3. Unity Hubにこのフォルダを追加し、**2022.3.22f1**で開きます。Package Managerによる依存取得・コンパイルが完了するまで待ちます。Upgradeは選びません。
 4. `Assets/TRACE/Generated/TraceStudio.unity` を開き、Play Mode / ClientSimで確認します。Prefabは同じフォルダの `TRACE.prefab` です。

@@ -1,5 +1,12 @@
 # 変更履歴
 
+## 2026-12-06 — Private GitHub保存・復元検証完了
+
+- mainをPrivateのmorinoakari/TRACEへPush。GitHubから新しい別フォルダーへCloneしてSDK3.10.3を公式配布から復元。
+- Unity2022.3.22f1のC#/Udon、Prefab/Scene、8種カタログ、日本語、Guide Creator検査PASS。依存バージョン変更・GUID参照切れゼロ、保護118ファイル一致。
+- 元開発の32保護ファイルとバックアップは維持。実VRChat/多人数/VRペン/Questは未検証。
+- preview-20261206-githubで初期保存の区切りを記録。機能追加・承認済み造形の変更はなし。
+
 ## 2026-12-06 — GitHub側の受け皿作成
 
 - ブラウザーで所有者morinoakari・名前の利用可否・Private設定を確認してTRACEを新規作成。originを登録。
