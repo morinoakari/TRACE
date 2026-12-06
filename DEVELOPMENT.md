@@ -23,7 +23,7 @@
 
 独立プロジェクトで公式ZIPからSDK 3.10.3をハッシュ照合して復元し、Unity 2022.3.22f1 batchmodeでC#/Udonコンパイル、8種カタログ、Prefab/SceneのMissing Scriptゼロ、日本語グリフ、マテリアル、Guide Creatorの球体抽出・平滑化にPASS。`Verification/editor-preflight-20261206.json` に記録。これは独立コピーの事前検証で、GitHub Cloneではない。
 
-GitHub：[morinoakari/TRACE](https://github.com/morinoakari/TRACE)、**Private**。初回コミットは `d65a828ac98b9b25fb29dbcaea0ae95ae6e74e69`。mainにPush済み。
+GitHub：[morinoakari/TRACE](https://github.com/morinoakari/TRACE)、**Public**。2026-12-06、ルド・ミュルトー等へURLで共有するため、所有者がPrivateからの変更を明示的に許可。誰でも閲覧・コピー可能で、検索等から見つかる可能性もある。第三者の編集権限は追加しない。初回コミットは `d65a828ac98b9b25fb29dbcaea0ae95ae6e74e69`。mainにPush済み。
 
 GitHub上の `d9af784abdbb86fde2efb8e7df876d517e7e19ef` を新しい別フォルダーへHTTPS Cloneし、SDKを公式配布から新規取得。Unity 2022.3.22f1でC#/Udon、Prefab/SceneのMissing Scriptゼロ、8種のガイドとサムネイル、日本語グリフ、マテリアル、Guide Creatorの曲面抽出・平滑化にPASS。全依存バージョン維持、GUID参照切れゼロ、118ファイルの保護ハッシュ一致、検証後のGit差分なし。証跡：`Verification/github-clone-20261206.json`。
 

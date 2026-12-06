@@ -1,5 +1,11 @@
 # 変更履歴
 
+## 2026-12-06 — 閲覧共有のためPublicへ変更
+
+- 所有者がルド・ミュルトー等への共有のためGitHub公開を明示許可。Publicへ変更し、一般閲覧者への編集権限は追加しない。
+- 現行の公開範囲・Clone手順・作業ルール・権利表示を更新。過去のPrivate検証記録は当時の事実として保持。
+- 実装、承認済み資産、Unity/SDK、BOOTH/VRChatの公開状態は変更しない。
+
 ## 2026-12-06 — Private GitHub保存・復元検証完了
 
 - mainをPrivateのmorinoakari/TRACEへPush。GitHubから新しい別フォルダーへCloneしてSDK3.10.3を公式配布から復元。
