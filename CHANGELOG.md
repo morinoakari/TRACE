@@ -1,5 +1,10 @@
 # 変更履歴
 
+## 2026-12-06 — GitHub側の受け皿作成
+
+- ブラウザーで所有者morinoakari・名前の利用可否・Private設定を確認してTRACEを新規作成。originを登録。
+- GitHub CLIの認証待ち。まだPushしておらず、GitHubからのClone検証も未実施。
+
 ## 2026-12-06 — Git管理用基準の準備（未公開）
 
 - 共有用8種プレビューから独立Unityプロジェクトを分離。

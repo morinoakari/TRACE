@@ -23,11 +23,11 @@
 
 独立プロジェクトで公式ZIPからSDK 3.10.3をハッシュ照合して復元し、Unity 2022.3.22f1 batchmodeでC#/Udonコンパイル、8種カタログ、Prefab/SceneのMissing Scriptゼロ、日本語グリフ、マテリアル、Guide Creatorの球体抽出・平滑化にPASS。`Verification/editor-preflight-20261206.json` に記録。これは独立コピーの事前検証で、GitHub Cloneではない。
 
-GitHub Privateリポジトリ作成、Push、GitHubからのCloneは認証待ちで未実施。Connectorでは `morinoakari` を確認したが、ブラウザーとGitHub CLIは未ログイン。既存リポジトリ一覧の可視範囲も認証後に再確認する。VPM Resolverの対話的自動復元は未検証で、今回実行したのは `Tools/Restore-Dependencies.ps1` による明示的な復元。
+GitHubのブラウザーログインを確認し、名前が利用可能であることを確認したうえで `https://github.com/morinoakari/TRACE` をPrivateで新規作成。ローカルのoriginも登録済み。PushとGitHubからのCloneはGitHub CLIの認証待ちで未実施。Connectorでは新しいPrivateリポジトリは404となり参照できていない。VPM Resolverの対話的自動復元は未検証で、今回実行したのは `Tools/Restore-Dependencies.ps1` による明示的な復元。
 
 初回コミット `d65a828ac98b9b25fb29dbcaea0ae95ae6e74e69` をGit bundleへ保存し、別フォルダーへClone。118ファイルのハッシュ一致後にSDKを公式配布から新規取得し、Unityの同じ検査にPASS（`Verification/local-bundle-clone-20261206.json`）。**ローカルGit bundleからのCloneであり、GitHubからのCloneはまだ行っていない。** 通常のローカルパス経由Cloneは実行環境のMSYS補助プロセス制限で失敗したため、ネイティブに読み出せるbundleを利用した。Unity新規インポートとコンパイルは動作した。
 
-認証後の残作業：アカウント・既存 `TRACE` の有無とPrivate属性を確認→重複・上書きせずPrivateリポジトリ作成→remote登録→Push→GitHubから別Clone→SDK復元とUnity検査→本書/CHANGELOGにURL・コミット・容量・結果を更新。外部公開・共同作業者招待・有料機能は実施しない。
+認証後の残作業：アカウントと既存 `morinoakari/TRACE` のPrivate属性を確認（再作成不要）→Push→GitHubから別Clone→SDK復元とUnity検査→本書/CHANGELOGにコミット・容量・結果を更新。外部公開・共同作業者招待・有料機能は実施しない。
 
 元プロジェクトの承認済み32ファイルのハッシュ不変、開発用チェックポイントと共有ZIPの現存、除外2題材のガイド/メッシュ/サムネイルGUID不在を確認。独立版の118ファイルは共有基準と一致。機密パターン・端末固有パス・メタ/GUIDも機械検査済み（未知の機密を完全検出する保証ではない）。
 
