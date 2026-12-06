@@ -1,0 +1,16 @@
+# Preserve Unity YAML, GUIDs and approved asset bytes exactly across platforms.
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.png binary
+*.otf binary
+*.ttf binary
+*.dll binary
+# Existing asset/license files retain their original bytes and Unity whitespace.
+/Assets/** -text -whitespace
+/Packages/** -text -whitespace
+/ProjectSettings/** -text -whitespace
+/ThirdParty/** -text -whitespace

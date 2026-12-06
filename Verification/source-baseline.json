@@ -1,0 +1,22 @@
+{
+  "baseline": "TRACE_SharePreview_20261206",
+  "checkpoint": "TRACE_20261206_Development_Checkpoint.zip",
+  "sharedIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    18
+  ],
+  "excludedIds": [
+    12,
+    24
+  ],
+  "sourceGuides": 8,
+  "sourceAssetFiles": 118,
+  "resolverVersion": "0.1.29",
+  "resolverZipSha256": "81d3ab96bfa4f7a8efd6699f51400ae69a1dea56cddbe623d3e28500f075bcb9"
+}

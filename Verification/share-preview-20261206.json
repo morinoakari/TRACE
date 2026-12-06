@@ -1,0 +1,22 @@
+{
+  "scope": "Previous separate Unity import and ClientSim verification; NOT a GitHub clone test",
+  "results": {
+    "status": "PASS",
+    "unity": "2022.3.22f1",
+    "vrchatSDK": "3.10.3",
+    "nativeExport": true,
+    "nativeImportInSeparateProject": true,
+    "catalogGuides": 8,
+    "missingScripts": 0,
+    "japaneseFontReferencesAndVisibleGlyphs": "PASS",
+    "udonCompile": "PASS",
+    "guideCreatorWithSmoothing": "PASS",
+    "clientSimAssertions": 159,
+    "removedModelPathsAndGUIDReferencesAbsent": true,
+    "packageScriptsShadersFontGuideDataMatchImportedFiles": 33,
+    "originalApproved32AssetsUnchanged": true,
+    "realVRChatMultiplayer": "NOT_TESTED",
+    "headsetAndPhysicalPen": "NOT_TESTED",
+    "AndroidQuest": "NOT_TESTED"
+  }
+}

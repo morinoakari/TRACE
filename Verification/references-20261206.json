@@ -1,0 +1,8 @@
+{
+  "resolvedMetaGUIDs": 6410,
+  "missingReferences": {},
+  "existingDependencyVersionChanges": {},
+  "newDependencies": {
+    "com.vrchat.core.vpm-resolver": "file:com.vrchat.core.vpm-resolver"
+  }
+}

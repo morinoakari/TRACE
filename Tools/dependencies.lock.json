@@ -1,0 +1,18 @@
+{
+  "source": "https://vrchat.github.io/packages/index.json",
+  "verifiedOn": "2026-12-06",
+  "packages": [
+    {
+      "name": "com.vrchat.base",
+      "version": "3.10.3",
+      "url": "https://github.com/vrchat/packages/releases/download/3.10.3/com.vrchat.base-3.10.3.zip",
+      "sha256": "00781edff4ac2bef0e1f2c45251a161d336f227a83c7eab9319c371987025111"
+    },
+    {
+      "name": "com.vrchat.worlds",
+      "version": "3.10.3",
+      "url": "https://github.com/vrchat/packages/releases/download/3.10.3/com.vrchat.worlds-3.10.3.zip",
+      "sha256": "f0b3957770e09cb2707aaf47836cde5e3d71483b3ee047aa3c7032322bbf6477"
+    }
+  ]
+}
