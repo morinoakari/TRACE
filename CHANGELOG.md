@@ -8,6 +8,7 @@
 - 日本語フォント・出典・ライセンス、開発文書、Git除外設定、資産監査とEditor検証の入口を整備。
 - 過去のImport/ClientSim159項目PASSを保存。今回のClone・実VRChatは別途記録する。
 - 独立コピーの公式SDK復元、Unity/Udonコンパイル、8種参照・日本語文字・Guide Creator検査PASS。元開発の承認済み32ファイルは不変。GitHub接続は認証待ち。
+- 初回コミットをローカルGit bundleから別Cloneし、資産ハッシュ、公式SDK再取得、Unity/Udon・参照・フォント・Creatorの検査にPASS。GitHubからのCloneは未実施。
 
 ## 2026-12-06 — 元開発の到達点
 
